@@ -1,0 +1,166 @@
+@charset "UTF-8";
+
+@use 'config' as *;
+
+
+/* タイトル系
+---------------------------------------------------------------------------- */
+.m-ttl01 {
+    display: flex;
+    flex-direction: column;
+    gap: rem(25);
+}
+.m-ttl01 ._en {
+    width: auto; // 個別設定
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        object-position: center;
+    }
+}
+.m-ttl01._pickup {
+    gap: rem(25);
+
+    ._en {
+        width: rem(426);
+        aspect-ratio: 426 / 60.06;
+    }
+}
+.m-ttl01._member {
+    gap: 0;
+
+    ._en {
+        width: rem(220);
+        aspect-ratio: 220 / 95;
+    }
+}
+.m-ttl01._employee-benefits {
+    gap: rem(4);
+
+    ._en {
+        width: rem(480.72);
+        aspect-ratio: 480.72 / 61.32;
+    }
+}
+
+.m-ttl01 ._ja {
+    display: flex;
+    align-items: center;
+    gap: 0 rem(10);
+    ._txt {
+        font-family: "Shippori Mincho B1", sans-serif;
+        @include fz(20,29,20,500);
+        padding-left: rem(5);
+    }
+    ._line {
+        display: inline-block;
+        width: rem(80);
+        height: 1px;
+        background-color: $base_color_gray01;
+    }
+}
+
+@media screen and (max-width: #{$breakpoint}px){
+    .m-ttl01 {
+        gap: 0;
+    }
+    .m-ttl01 ._en {
+        width: rem(303);
+        aspect-ratio: 303 / 64;
+    }
+    .m-ttl01 ._ja {
+        gap: 0 vw(8);
+        ._txt {
+            @include spfz(18);
+            padding-left: vw(3);
+        }
+        ._line {
+            width: vw(81);
+        }
+    }
+    .m-ttl01._pickup {
+        gap: 0;
+
+        ._en {
+            width: vw(303);
+            aspect-ratio: 303 / 64;
+        }
+    }
+    .m-ttl01._member {
+        gap: vw(7);
+
+        ._en {
+            width: vw(147);
+            aspect-ratio: 147 / 64;
+        }
+    }
+    .m-ttl01._employee-benefits {
+        gap: vw(4);
+
+        ._en {
+            width: vw(324);
+            aspect-ratio: 324 / 64;
+        }
+    }
+
+}
+
+
+
+/* パーツ系
+---------------------------------------------------------------------------- */
+// <span class="m-arrow-circle"></span>
+
+.m-arrow-circle {
+    width: rem(20);
+	aspect-ratio: 1;
+	background-color: #484848;
+	border: 1px solid #484848;
+	border-radius: 50%;
+	position: relative;
+
+    &::before {
+        content: '';
+        width: rem(7);
+        height: rem(7);
+        position: absolute;
+        top: 50%;
+        left: 45%;
+        translate: -50% -50%;
+        border-top: rem(2) solid #fff;
+        border-right: rem(2) solid #fff;
+        transform: rotate(45deg);
+    }
+}
+.m-arrow-circle._w-20 {
+    width: rem(20);
+
+    &::before {
+        width: rem(5);
+        height: rem(5);
+        border-top-width: rem(2);
+        border-right-width: rem(2);
+    }
+}
+.m-arrow-circle._col-green {
+    background-color: #00A73C;
+    border-color: #00A73C;
+}
+.m-arrow-circle._col-blue {
+    background-color: #6C9BD2;
+    border-color: #6C9BD2;
+}
+
+@media screen and (max-width: #{$breakpoint}px){
+    .m-arrow-circle {
+        width: vw(25);
+    }
+    .m-arrow-circle::before {
+        width: vw(7);
+        height: vw(7);
+        border-top: vw(2) solid #fff;
+        border-right: vw(2) solid #fff;
+    }
+}

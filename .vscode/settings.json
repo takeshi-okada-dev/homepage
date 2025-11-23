@@ -1,0 +1,21 @@
+{
+    "workbench.colorTheme": "Default Dark+",
+    // 保存時に自動フォーマット
+    "editor.formatOnSave": true,
+    // 各言語で使うフォーマッターを指定
+    "[css]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[scss]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[html]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[javascript]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[php]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+    }
+}

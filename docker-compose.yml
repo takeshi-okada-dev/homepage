@@ -1,0 +1,10 @@
+version: "3.9"
+
+services:
+  php:
+    build: .
+    container_name: home-php-dev
+    ports:
+      - "8890:80"
+    volumes:
+      - ./home:/var/www/html/home
