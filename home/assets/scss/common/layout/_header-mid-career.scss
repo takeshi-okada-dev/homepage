@@ -1,0 +1,66 @@
+@use '../config' as *;
+
+/*------------- .l-header -------------*/
+.l-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0 rem(10);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: min(pcvw(110), 110px);
+  padding-inline: pcvw(50) pcvw(150);
+  background-color: transparent;
+  z-index: 9000;
+}
+
+.l-header-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0 min(pcvw(37), 37px);
+}
+
+.l-header-logo {
+  display: block;
+  width: min(pcvw(188), 188px);
+  aspect-ratio: 188 / 47;
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+  }
+}
+
+.l-header-wrap-txt {
+  @include fz(20, 29, 40, 700);
+  font-size: min(pcvw(20), 20px);
+  color: $base_color_white;
+  padding-block: min(pcvw(8), 8px);
+  padding-inline: min(pcvw(20), 20px);
+  background-color: $base_color_blue01;
+}
+
+@media screen and (max-width: #{$breakpoint}px) {
+  .l-header {
+    gap: vw(10);
+    height: vw(70);
+    padding-inline: vw(20);
+  }
+
+  .l-header-wrap {
+    gap: 0 vw(10);
+  }
+
+  .l-header-logo {
+    width: vw(100);
+  }
+
+  .l-header-wrap-txt {
+    @include spfz(12);
+    padding-block: vw(5);
+    padding-inline: vw(10);
+  }
+}

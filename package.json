@@ -1,14 +1,14 @@
 {
-  "name": "obayashi_dev",
+  "name": "okada_homepage",
   "version": "1.0.0",
   "description": "補足 ・docker compose exec php bashでDocker環境にアクセスできる",
-  "homepage": "https://github.com/takeshi-okada-dev/obayashi_dev#readme",
+  "homepage": "https://github.com/takeshi-okada-dev/homepage#readme",
   "bugs": {
-    "url": "https://github.com/takeshi-okada-dev/obayashi_dev/issues"
+    "url": "https://github.com/takeshi-okada-dev/homepage/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/takeshi-okada-dev/obayashi_dev.git"
+    "url": "git+https://github.com/takeshi-okada-dev/homepage.git"
   },
   "license": "ISC",
   "author": "",
@@ -16,7 +16,7 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "sass": "sass --no-source-map recruit/assets/scss:recruit/assets/css"
+    "sass": "sass --no-source-map home/assets/scss:home/assets/css"
   },
   "devDependencies": {
     "sass": "^1.94.0"

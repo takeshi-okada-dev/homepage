@@ -1,0 +1,7 @@
+@use '../config' as *;
+
+/*------------- .l-header -------------*/
+// 各サイト共通ヘッダーに記述する
+
+@media screen and (max-width: #{$breakpoint}px) {
+}
